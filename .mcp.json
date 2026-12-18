@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "destiny-blue": {
+      "type": "http",
+      "url": "https://www.destincondogetaways.com/api/claude-mcp"
+    }
+  }
+}
