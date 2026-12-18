@@ -1,9 +1,27 @@
 {
   "name": "destiny-blue",
   "displayName": "Destiny Blue - Destin Beach Condos",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Find a beachfront Destin condo at Pelican Beach Resort with live, all-in prices (taxes and fees included), and book direct.",
-  "author": { "name": "Destin Condo Getaways", "url": "https://www.destincondogetaways.com" },
+  "author": {
+    "name": "Destin Condo Getaways",
+    "url": "https://www.destincondogetaways.com"
+  },
   "homepage": "https://www.destincondogetaways.com/destin-ai-concierge",
-  "license": "MIT"
+  "license": "MIT",
+  "icon": "./icon.png",
+  "keywords": [
+    "travel",
+    "vacation-rental",
+    "destin",
+    "florida",
+    "beach",
+    "condo",
+    "hospitality"
+  ],
+  "repository": "https://github.com/ozancili-del/destiny-blue-claude-plugin",
+  "documentationUrl": "https://www.destincondogetaways.com/destin-ai-concierge",
+  "supportUrl": "https://www.destincondogetaways.com/destin-ai-concierge",
+  "privacyPolicyUrl": "https://www.destincondogetaways.com/privacy",
+  "termsOfServiceUrl": "https://www.destincondogetaways.com/terms"
 }
